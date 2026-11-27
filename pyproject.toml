@@ -1,0 +1,10 @@
+[project]
+name = "ocean-steer"
+version = "0.1.0"
+description = "An ocean steering vector for Qwen2.5-1.5B-Instruct"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "torch==2.6.0",
+    "transformers==4.50.3",
+]
